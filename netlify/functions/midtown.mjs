@@ -26,8 +26,6 @@ export function applyScore(players, body, now = Date.now()) {
   if (!/^[a-z0-9]{10,32}$/.test(id)) return { err: "bad_id" };
   const name = cleanName(body.name);
   if (!name) return { err: "bad_name" };
-  const key = name.toLowerCase();
-  for (const [pid, p] of Object.entries(players)) if (pid !== id && p.n.toLowerCase() === key) return { err: "name_taken" };
   const followers = int(body.followers, 0, 2_000_000) ?? 0;
   const cash = int(body.cash, 0, 50_000_000) ?? 0;
   const best = int(body.best, 0, 3_600_000);            // ms for 3 laps; 0 = no race yet
