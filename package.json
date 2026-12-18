@@ -1,0 +1,9 @@
+{
+  "name": "midtown-scoreboard",
+  "private": true,
+  "type": "module",
+  "description": "Online leaderboard for Midtown Street Race",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15"
+  }
+}

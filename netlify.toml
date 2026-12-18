@@ -1,0 +1,7 @@
+# Only the leaderboard lives here. The game itself is served by GitHub Pages from the main branch.
+[build]
+  publish = "public"
+  command = "echo scoreboard"
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
