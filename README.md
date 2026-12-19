@@ -51,12 +51,15 @@ On iPhone, turn the silent switch off to hear sound. For full screen, use Safari
 ## Built with
 
 - [Three.js](https://threejs.org) (MIT) for 3D rendering
+- [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) (MIT) for the animated people
 - Web Audio API for every sound and the music
 - One HTML file
 
 Built by [Ajay Ram](https://github.com/ajayramxai) with AI assistance (Claude). Billboards and screens feature work by [AchieverCoach Media](https://achievercoachmedia.com).
 
 The video clips in `videos/` are AchieverCoach Media portfolio work and are not covered by any open-source licence.
+
+The people in `people/` come from Microsoft Rocketbox (© 2020 Microsoft, MIT License, see `people/LICENSE-Rocketbox.md`), converted for the web.
 
 ## Source code and licence
 
