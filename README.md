@@ -1,52 +1,70 @@
 # Midtown Street Race
 
-A GTA-style night-city racer that runs in the browser — built by talking to AI.
+**An open-world New York you can race, fly and wreck, running in a browser tab. No install, no sign-up.**
 
-**▶ Play it:** https://ajayramxai.github.io/midtown-street-race/
+### ▶ [Play it now](https://ajayramxai.github.io/midtown-street-race/)
 
-Race a wedge supercar, a fastback muscle car or a sport bike through Manhattan-style avenues against three AI rivals. Get out and walk, take parked cars or carjack a cab, and explore the whole city — the road is only a suggestion.
+[![Thirteen seconds of the game: a police chase in the rain, a drive past the billboards, a fighter jet between the towers, a tank, a jetpack at sunset and an explosion](pictures/hero.webp)](https://ajayramxai.github.io/midtown-street-race/)
 
-## Features
+*Everything on this page was recorded in the game itself.*
 
-- A big city with districts: Midtown core, Financial District towers, Old Brick brownstones, Docklands warehouses and containers, East Village and Midtown Park with a pond, linked by curving GTA-style avenues (Midtown Ring, Neon Highway, Financial Avenue and more) with their own traffic
-- Landmarks with life: Ferris wheel carnival, construction crane, fountain plaza, basketball court, food trucks, joggers and a news helicopter
-- 3D city with a live sky: golden sunset → neon night → rainstorm with lightning, wet reflective roads and working traffic lights
-- **Creator City** free roam: earn views and followers from stunt jumps, drift zones and near misses, and climb from Rookie to Legend
-- In-game phone with missions: Rush Delivery, Taxi Fare, Stunt Reel and Drift King
-- Game-style home screen: player card with creator rank, Free Roam, Race, Garage, Leaderboard, Settings and How to play
-- Garage: 8 cars and 3 bikes with studio photos rendered in-game, buy rides with in-game cash, unlock rides with followers, paint jobs, engine / nitro / tyre upgrades and repairs, saved on your device
-- Shops at the park gate: taco and burger trucks (food heals you, Volt energy makes you run faster, film a food review for views) and the Drip Co. clothing store (hats, tops, pants, shoes, sunglasses, chains), with sellers who greet you
-- Deer, dogs and cats in the park and cats on the streets: they meow, bark or call when you get close, look at you, and run off if you hit them (they never get hurt)
-- Fairer 4–5 star chases: police can't land hits back to back, moving targets are harder to hit, and army shells hurt less
-- Car damage: dents, smoke, smashed headlights; skid marks and tyre smoke
-- Supercar, fastback, GT coupe (unlockable), and three motorbikes: a classic Bullet-style bike, a sport bike and a race bike (unlockable), plus city traffic: taxis, buses, SUVs, vans, pickups and hatchbacks
-- 3-lap race against three named rivals (rivals only appear in races), nitro boost
-- 5-star wanted level: cruisers → officers who shoot → SWAT trucks → a police helicopter with a spotlight and marksman → an army tank; escape for a cash bonus
-- NEWS 7 helicopter films your big chases live for extra views
-- Weapon shop: pistol, SMG, shotgun, assault rifle, sniper rifle, minigun, grenade launcher and rocket launcher; shot-up cars smoke, catch fire and blow up
-- An elevated train line circling the city
-- A river with a dock and drivable speedboats moored along the riverside; swim to the wall to climb out
-- Full city map with district and avenue names; tap anywhere or pick a place and the GPS routes you along the roads
-- On foot: walk, punch, pistol, get in any parked or moving car, bus, cop car or army tank (tanks shrug off bullets and fire their cannon); people react out loud
-- Your name on your number plate and next to your health bar
-- Online leaderboard: top 10 for followers, money and fastest 3-lap race (scores kept by a small Netlify function on the `scoreboard` branch)
-- Cheat codes (press ` or / on a keyboard, or tap 🎮): GODMODE (unlimited health), TANKMODE, BIGBUS, SUPERCAR, FULLHEAL, NOSTARS, FIVESTARS, ALLGUNS, CASHFLOW
-- Animated game HUD, mini-map, three camera views, drag to look around
-- Engine, crash and city sounds plus a synthwave soundtrack, all generated in the browser
-- Plays on phones (portrait or landscape) and desktop
+Take a supercar through traffic, lose the police, steal a tank, jetpack to a rooftop, or drive to the airport and leave in a fighter jet. The cars, the planes and the city were built for this game by talking to AI.
+
+| | |
+|---|---|
+| ![Fighter jet over the towers at sunset](pictures/jet.jpg) | ![Three police cars behind a yellow supercar at night](pictures/night.jpg) |
+| **Fly.** Four planes at a real airport, a jetpack and a parachute | **Run.** The police answer to what you do, from one patrol car to a tank |
+| ![A police car explodes behind the player](pictures/crash.jpg) | ![Two people with shopping bags walk past a café](pictures/street.jpg) |
+| **Wreck.** Bodywork bends where you hit it, glass cracks, fuel burns | **Look around.** Shops, cafés, food carts, dogs, a park and a river |
+
+![Five stars: patrol cars, a SWAT truck and burning wrecks around the player](pictures/police.jpg)
+
+## What you can do
+
+- **Race:** 3 laps against three rivals, or 14 street events with 10 named drivers. No police while you race: it is you against them
+- **Race a friend's ghost:** finish a race, send one link, and they race your exact laps in their own browser
+- **Tank Rampage:** 90 seconds, one army tank, a whole city in the way. Bronze, silver and gold
+- **Join the police:** chase and stop drivers who run, and climb five ranks
+- **Dogfight:** waves of enemy jets over the city, with guns, homing missiles and flares
+- **Sky Rush:** ring courses through the city, flown by jetpack or plane, against your own best time
+- **Get chased:** knock somebody over and nobody comes. Kill somebody and a patrol car is there in seconds. Start firing rockets and you get roadblocks, SWAT, a helicopter and a tank
+- **Drive anything:** supercars, muscle cars, taxis, buses, police cars, SWAT trucks, boats, a helicopter, three motorbikes and an army tank
+- **Go up:** press J for the jetpack, land on any roof, jump and open the parachute
+- **Save the moment:** press Y after a crash or a jump for a replay with slow motion and seven cameras, and export it as a vertical or wide video
+- **Be a creator:** stunts, near misses and drifts earn views, followers and money for new cars and paint
+
+## A city that behaves like New York
+
+- Avenues with working traffic lights, brick houses with fire escapes, glass towers, brownstones, docks, a park with a pond, two bridges and an airport
+- Day, sunset, night, rain and snow. **Live New York** uses the real time and weather in New York City right now (weather by [Open-Meteo](https://open-meteo.com))
+- People who blink, look at you and move their lips when they talk. They walk dogs, wait for the bus, eat at food carts and run when trouble starts
+- Street lamps, shop windows and headlights that light the pavement at night
+- The cars were modelled in Blender for this game, and each one bends and breaks where it is hit
+
+## Runs on your computer and your internet
+
+The game picks its quality for your graphics chip and connection, from Low to High, and you can change it in Settings. **Download full game** in the menu loads everything first, so nothing loads while you play.
 
 ## Controls
 
-| Action | Keyboard | Phone |
-|---|---|---|
-| Drive / walk | WASD or arrow keys | ◀ ▶ GAS BRAKE |
-| Handbrake / punch | Space | HAND / PUNCH |
-| Get in / out | F | GET IN / GET OUT |
-| Camera | C, drag the mouse, wheel to zoom | VIEW, drag on screen |
-| Pause | P or Esc | ❚❚ |
-| Music | M | ♪ button |
+| Action | Keyboard |
+|---|---|
+| Drive or walk | W A S D or arrow keys |
+| Handbrake, jump, punch | Space |
+| Get in or out | F |
+| Look around | Slide the mouse or a finger on the touchpad, on foot and in the car. Wheel or pinch zooms |
+| Change view: close behind, far, inside | C |
+| Weapon out, weapon away | Q |
+| Aim | Mouse aims, click fires, right click zooms, 1 to 9 or the wheel picks a weapon |
+| Jetpack | J, then W A S D, Space up, C down, Shift boost |
+| Parachute | Space while falling |
+| Plane | W power, A D turn, Space nose up, C nose down, hold S to land, F jump out |
+| Fighter jet | Q guns, E missile, X flares |
+| Replay and video | Y |
+| Photo mode | O |
+| Music, pause | M, P or Esc |
 
-On iPhone, turn the silent switch off to hear sound. For full screen, use Safari's Share → **Add to Home Screen** and open it from there.
+It also plays on phones with touch buttons.
 
 ## Built with
 
@@ -54,7 +72,7 @@ On iPhone, turn the silent switch off to hear sound. For full screen, use Safari
 - [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) (MIT) for the animated people
 - Animal sounds: CC0 recordings from OpenGameArt.org (see `sounds/CREDITS.md`)
 - Web Audio API for every sound and the music
-- One HTML file
+- No game engine and no install: a web page, models and pictures that load while you play
 
 Built by [Ajay Ram](https://github.com/ajayramxai) with AI assistance (Claude). Billboards and screens feature work by [AchieverCoach Media](https://achievercoachmedia.com).
 
