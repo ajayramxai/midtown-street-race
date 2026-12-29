@@ -64,7 +64,7 @@ The game picks its quality for your graphics chip and connection, from Low to Hi
 | Photo mode | O |
 | Music, pause | M, P or Esc |
 
-It also plays on phones with touch buttons.
+It also plays on phones: tap play and it starts in landscape with touch buttons.
 
 ## Built with
 
